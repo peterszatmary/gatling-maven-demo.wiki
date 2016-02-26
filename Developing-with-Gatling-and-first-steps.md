@@ -1,6 +1,9 @@
 # Developing with Gatling and first steps
 
 
+## Setting up your IDE
+
+
 Tutorial is written for Intelijj Idea version 15.
 
 
@@ -19,10 +22,18 @@ You can check if everything is ok with your Scala SDK setup
 ![check if everything is ok with scala sdk](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/scala-sdk-is-ok.png)
 
 
-- we need to create **scala** directory (on same hierarchy level like your java directory) and put them all Gatling tests.
+- you need to create **scala** directory (on same hierarchy level like your java directory) and put here all Gatling tests.
 
-![yyy](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/structure.png)
+![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/structure.png)
 
+
+## First maven run 
+
+Because of our bounding Gatling to execution phase (see **pom.xml**) you can run all test with just simple 
+
+```shell
+mvn install test
+```
 
 
 
