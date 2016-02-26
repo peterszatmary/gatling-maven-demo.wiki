@@ -29,10 +29,16 @@ You can check if everything is ok with your Scala SDK setup
 
 ## First maven run 
 
-Because of our bounding Gatling to execution phase (see **pom.xml**) you can run all test with just simple 
+Because of our bounding Gatling to execution phase (see **pom.xml**) you can run all test with just simple (at least) 
 
 ```shell
-mvn install test
+mvn verify
+```
+
+or
+
+```shell
+mvn install
 ```
 
 
