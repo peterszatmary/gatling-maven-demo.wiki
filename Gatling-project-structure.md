@@ -30,6 +30,6 @@ With this file you can configure behaviour of Recorder.
 With this file you can configure behaviour of whole Gatling, that means for all Gatling tests. 
 
 
-File BasicSimulation.scala
+## File BasicSimulation.scala
 
 is first hello world Gatling test.
