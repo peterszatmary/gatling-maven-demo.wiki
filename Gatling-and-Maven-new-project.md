@@ -30,7 +30,7 @@ If you have already Scala plugin and Scala SDK in your Intelijj Idea you can cre
 
 you need to create **scala** directory (on same hierarchy level like your java directory) and put here all Gatling tests. This step is not necessary if you trying to run project from this repository.
 
-![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png
+![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png)
 
 
 
