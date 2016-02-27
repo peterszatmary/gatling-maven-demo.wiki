@@ -9,3 +9,4 @@ is an open-source load testing framework based on [Scala](http://www.scala-lang.
 ## Information sources
 
 [Gatling main page](http://gatling.io/)
+[Gatling DSL guide](http://gatling.io/#/cheat-sheet/2.1.7)
