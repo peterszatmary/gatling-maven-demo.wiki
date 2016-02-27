@@ -1,4 +1,4 @@
-# Gatling and new project
+# Gatling and new Maven project
 
 
 After first steps you have two posibilities (not necessary if you follow sources from this repository)
