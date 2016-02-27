@@ -6,7 +6,7 @@ Tutorial is written for Intelijj Idea version 15.
 You may do next steps
 
 - install Scala plugin
-- download and setup Scala SDK (latest 2.11.7) with Maven
+- download and setup Scala SDK (latest 2.11.7) with Maven or manually
 
 
 If you would like to create your own project follow please [Gatling and new Maven project](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-and-Maven-new-project). If you try to run project from this repository ([gatling-maven-demo](https://github.com/peterszatmary/gatling-maven-demo)) than after these 2 steps just clone the project in standard way.
