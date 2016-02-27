@@ -9,6 +9,7 @@ You may do next steps
 - download and setup Scala SDK (latest 2.11.7)
 - create basic maven project
 - create scala directory for Gatling tests
+- run Gatling with Maven
 
 
 
