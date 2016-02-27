@@ -44,7 +44,9 @@ You can check if everything  is ok  with your Scala SDK setup
 
 ## Whats next ?
 
-If you would like to create your own project follow please next [wiki page](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-and-Maven-new-project). If you try to run project from this repository (gatling-maven-demo) than after these 2 steps just clone the project in standard way.
+If you would like to create your own project follow please next [wiki page](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-and-Maven-new-project). If you try to run project from this repository (gatling-maven-demo) than after 2 steps described above clone the project in standard way.
 
-
+```shell
+git clone https://github.com/peterszatmary/gatling-maven-demo.wiki.git
+```
 
