@@ -3,7 +3,7 @@
 You can find here prerequisites for starting to write Gatling tests. 
 Tutorial is written for Intelijj Idea version 15.
 
-You may do next steps
+You could do next steps
 
 - install Scala plugin
 - download and setup Scala SDK (latest 2.11.7) with Maven or manually
@@ -32,7 +32,7 @@ first install Scala plugin for turning your IDE to Scala development environment
 ### Scala SDK 
 
 we have Java project with Maven. Gatling is actually written in Scala. So we need download and setup Scala SDK.
-We can do it [manually]() or with Maven. With maven add just next dependency 
+We can do it manually (not described here) or with Maven. With maven add just next dependency 
 
 ```xml
 <dependency>
