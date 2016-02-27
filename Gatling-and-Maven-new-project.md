@@ -44,9 +44,7 @@ type ```1```
 
 Next steps are just about groupId and artifactId and package that means standard maven informations.
 
-After build success you will have something like this 
-
-![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png)
+After build success you will have gatling [project structure](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-project-structure).
 
 ## Creating project with quickstart maven archetype 
 
