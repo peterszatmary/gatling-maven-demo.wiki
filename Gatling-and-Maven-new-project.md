@@ -1,7 +1,10 @@
 # Gatling and new Maven project
 
+You can avoid this tutorial if you need just  run source from this repository.
 
-After [first steps](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-prerequisites-for-start) you have two posibilities (not necessary if you follow sources from this repository)
+If you would like your own new project than after [first steps](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-prerequisites-for-start) you have two posibilities one with Maven (is easier) and manuall.
+
+Manually 
 
 - create basic maven project (maven-archetype-quickstart)
 - create scala directory for Gatling tests
