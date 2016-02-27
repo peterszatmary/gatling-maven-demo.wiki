@@ -6,6 +6,8 @@ This post will describe what is what in Gatling project structure.
 ![Gatling maven project structure](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png)
 
 
+What is nice with this project that we are trying to use Gatling that is actually scala project and write with Scala Gatling DSL performance tests for Java project. Its not big surprise that is very easy use Scala with Java.
+
 ## File src/test/scala/Engine.scala
 
 Run all tests but it needs your prompts. I find this not so cool for automatic builds. And if you need automatic way to run tests you can delete it.
