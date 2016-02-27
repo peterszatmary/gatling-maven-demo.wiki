@@ -40,7 +40,7 @@ You can check if everything  is ok  with your Scala SDK setup
 
 ### New maven project
 
-If you have already Scala plugin and Scala SDK in your Intelijj Idea you can create basic maven project. This step is not necessary if you trying to run project from this repository.
+If you have already Scala plugin and Scala SDK in your Intelijj Idea you can create basic maven project (**maven-archetype-quickstart**). This step is not necessary if you trying to run project from this repository.
 
 
 ### Scala directory for tests
@@ -68,7 +68,6 @@ or
 ```shell
 mvn gatling:execute
 ```
-
 
 
 
