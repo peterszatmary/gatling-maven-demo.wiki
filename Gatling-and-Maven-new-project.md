@@ -50,7 +50,7 @@ Choose io.gatling.highcharts:gatling-highcharts-maven-archetype version:
 Choose a number: 14: 
 ```
 
-I choose ```13```
+I chose ```13```
 
 Next steps are just about groupId and artifactId and package that means standard maven informations.
 
