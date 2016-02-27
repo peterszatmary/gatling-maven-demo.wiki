@@ -17,6 +17,8 @@ Run all tests but it needs your prompts. I find this not so cool for automatic b
 
 After run this Test the Recorder opens. Recorder records your playing with application and can automatically generate gatling tests for you.
 
+[Gatling recorder](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/recorder.png)
+
 ## File src/test/scala/IDEPathHelper.scala
 
 Its just helper for Recorder ... You need it :)
