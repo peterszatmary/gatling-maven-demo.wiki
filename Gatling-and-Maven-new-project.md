@@ -33,7 +33,7 @@ than type
 gatling
 ```
 
-afte that you can see
+After that you can see
 
 ```shell
 1: remote -> io.gatling.highcharts:gatling-highcharts-maven-archetype (gatling-highcharts-maven-archetype)
@@ -42,7 +42,11 @@ Choose a number or apply filter (format: [groupId:]artifactId, case sensitive co
 
 type ```1```
 
-next steps are just about groupId and artifactId and package that means standard maven informations.
+Next steps are just about groupId and artifactId and package that means standard maven informations.
+
+After build success you will have something like this 
+
+![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png)
 
 ## Creating project with quickstart maven archetype 
 
