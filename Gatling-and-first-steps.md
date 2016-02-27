@@ -7,8 +7,19 @@ You may do next steps
 
 - install Scala plugin
 - download and setup Scala SDK (latest 2.11.7)
-- create basic maven project
+
+After that you have two posibilities (not necessary if you follow sources from this repository)
+
+- create basic maven project (maven-archetype-quickstart)
 - create scala directory for Gatling tests
+- add other stuffs to project (conf files ...)
+
+or 
+
+- create Gatling maven project (gatling-highcharts-maven-archetype)
+
+Finally
+
 - run Gatling with Maven
 
 
