@@ -18,8 +18,28 @@ Finally
 
 ## Creating project with Gatling maven archetype 
 
+just run 
 
+```shell
+mvn archetype:generate
+```
 
+than type
+
+```shell
+gatling
+```
+
+afte that you can see
+
+```shell
+1: remote -> io.gatling.highcharts:gatling-highcharts-maven-archetype (gatling-highcharts-maven-archetype)
+Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): 
+```
+
+type ```1```
+
+next steps are just about groupId and artifactId and package that means standard maven informations.
 
 ## Creating project with quickstart maven archetype 
 
