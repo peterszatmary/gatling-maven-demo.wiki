@@ -40,12 +40,12 @@ You can check if everything  is ok  with your Scala SDK setup
 
 ### New maven project
 
-If you have already Scala plugin and Scala SDK in your Intelijj Idea you can create basic maven project.
+If you have already Scala plugin and Scala SDK in your Intelijj Idea you can create basic maven project. This step is not necessary if you trying to run project from this repository.
 
 
 ### Scala directory for tests
 
-you need to create **scala** directory (on same hierarchy level like your java directory) and put here all Gatling tests.
+you need to create **scala** directory (on same hierarchy level like your java directory) and put here all Gatling tests. This step is not necessary if you trying to run project from this repository.
 
 ![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/structure.png)
 
@@ -68,7 +68,6 @@ or
 ```shell
 mvn gatling:execute
 ```
-
 
 
 
