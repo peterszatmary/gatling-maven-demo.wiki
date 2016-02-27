@@ -2,21 +2,8 @@
 
 You can avoid this tutorial if you need just  run source from this repository.
 
-If you would like your own new project than after [first steps](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-prerequisites-for-start) you have two posibilities one with Maven (is easier) and manuall.
+If you would like your own new project than after [first steps](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-prerequisites-for-start) you have two posibilities one with Maven (is easier) and manual (am not describing it because we have Maven here).
 
-Manual one 
-
-- create basic maven project (maven-archetype-quickstart)
-- create scala directory for Gatling tests
-- add other stuffs to project (conf files ...)
-
-or 
-
-- create Gatling maven project (gatling-highcharts-maven-archetype)
-
-Finally
-
-- run Gatling with Maven
 
 
 ## Creating project with Gatling maven archetype 
@@ -46,17 +33,6 @@ Next steps are just about groupId and artifactId and package that means standard
 
 After build success you will have gatling [project structure](https://github.com/peterszatmary/gatling-maven-demo/wiki/Gatling-project-structure).
 
-## Creating project with quickstart maven archetype 
-
-If you have already Scala plugin and Scala SDK in your Intelijj Idea you can create basic maven project (**maven-archetype-quickstart**). This step is not necessary if you trying to run project from this repository.
-
-
-### Scala directory for tests
-
-you need to create **scala** directory (on same hierarchy level like your java directory) and put here all Gatling tests. This step is not necessary if you trying to run project from this repository.
-
-![Structure of project](https://github.com/peterszatmary/just-like-that/blob/master/imgs/gatling-maven-demo/maven-gatling-demo-structure.png)
-
 
 
 ## First maven run 
@@ -77,3 +53,5 @@ or
 ```shell
 mvn gatling:execute
 ```
+
+Yes we can also run _src/test/scala/Engine_ but it needs your prompts. I find this not so cool for automatic builds. 
