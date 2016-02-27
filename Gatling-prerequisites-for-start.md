@@ -42,6 +42,7 @@ We can do it [manually]() or with Maven. With maven add just next dependency
 </dependency>
 ```
 
+You can find whole [pom.xml here](https://github.com/peterszatmary/gatling-maven-demo/blob/master/pom.xml).
 
 
 ## Whats next ?
