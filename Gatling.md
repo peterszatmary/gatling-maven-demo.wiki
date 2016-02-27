@@ -1,4 +1,4 @@
-# Gatling and testing
+# Gatling
 
 is an open-source load testing framework based on [Scala](http://www.scala-lang.org/), [Akka](http://akka.io/) and [Netty](http://netty.io/). It promises :
   
