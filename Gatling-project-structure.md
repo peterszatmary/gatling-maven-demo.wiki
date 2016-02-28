@@ -38,7 +38,7 @@ is first hello world Gatling test.
 
 ## File src/test/resources/logback.xml
 
-Gatling uses for logging [logback](http://logback.qos.ch/manual/introduction.html) framework. Log file is created in **target/results/.../simulation.log** file.
+Gatling uses for logging [logback](http://logback.qos.ch/manual/introduction.html) framework. Log file is created in **target/results/gatling/.../simulation.log** file.
 
 For example 
 
