@@ -10,3 +10,7 @@ is an open-source load testing framework based on [Scala](http://www.scala-lang.
 
 - [Gatling main page](http://gatling.io/)
 - [Gatling DSL guide](http://gatling.io/#/cheat-sheet/2.1.7)
+
+## Gatling and Maven
+
+- [gatling-maven-plugin](http://mvnrepository.com/artifact/io.gatling/gatling-maven-plugin)
