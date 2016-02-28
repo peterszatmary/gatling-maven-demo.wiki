@@ -35,3 +35,19 @@ With this file you can configure behaviour of whole Gatling, that means for all 
 ## File BasicSimulation.scala
 
 is first hello world Gatling test.
+
+## File src/test/resources/logback.xml
+
+Gatling uses for logging [logback](http://logback.qos.ch/manual/introduction.html) framework. Log file is created in **target/results/.../simulation.log** file.
+
+For example 
+
+```shell
+maven.gatling.demo.BasicSimulation	0	RUN	1456585038925	o	2.0
+Scenario Name	6672243150611002918-0	USER	START	1456585038966	0
+Scenario Name	6672243150611002918-0	REQUEST		request_1	1456585039028	1456585039133	1456585039174	1456585039174	OK	 
+Scenario Name	6672243150611002918-0	REQUEST		request_1 Redirect 1	1456585039200	1456585039241	1456585039299	1456585039299	OK	 
+Scenario Name	6672243150611002918-0	REQUEST		request_2	1456585046314	1456585046351	1456585046501	1456585046501	OK	 
+```
+
+You can configure this logging with **logback.xml** (other logging message format or level ...).
