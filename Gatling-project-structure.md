@@ -50,4 +50,4 @@ Scenario Name	6672243150611002918-0	REQUEST		request_1 Redirect 1	1456585039200	
 Scenario Name	6672243150611002918-0	REQUEST		request_2	1456585046314	1456585046351	1456585046501	1456585046501	OK	 
 ```
 
-You can configure this logging with **logback.xml** (other logging message format or level ...).
+You can configure logging with **logback.xml** (for changing logging message format, changing logging level ...).
